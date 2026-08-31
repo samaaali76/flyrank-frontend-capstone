@@ -13,7 +13,7 @@ import { checkRateLimit } from '@/lib/rate-limit';
 // stuck or unusually long generation can't tie up the function
 // indefinitely (Vercel's own plan limit is the hard ceiling; this is
 // the app being a good citizen within that).
-export const maxDuration = 30;
+export const maxDuration = 60;
 
 // The API key is read from the server-only environment variable
 // GOOGLE_GENERATIVE_AI_API_KEY (set in .env.local, never exposed to the client).
